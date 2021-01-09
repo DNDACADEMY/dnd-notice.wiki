@@ -44,3 +44,17 @@ Git 브랜치 전략 세우기
 |[7주차](https://github.com/DNDACADEMY/dnd-notice/wiki/7%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)|배포준비|
 |[8주차](https://github.com/DNDACADEMY/dnd-notice/wiki/8%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)|최종 발표|
 ***
+
+## 조별 대시보드
+
+|조이름|대시보드 링크|
+|------|---|
+|1조|[노션링크 바로가기]()|
+|2조|[노션링크 바로가기]()|
+|3조|[노션링크 바로가기]()|
+|4조|[노션링크 바로가기](https://www.notion.so/1-d9a5a2f931924facabc16471d4306fd9)|
+|5조|[노션링크 바로가기](https://www.notion.so/330adbd74609421e89a9473e84a8204f)|
+|6조|[노션링크 바로가기](https://www.notion.so/7646a61283054d7794f42e3ab62ca798)|
+|7조|[노션링크 바로가기](https://www.notion.so/1-TASK-fd0188e811b24bfcaff2aebc8d85a5af)|
+|8조|[노션링크 바로가기](https://www.notion.so/D-D-4-8-1bd8e83c2b38406b9f2e0c429a8b35fb)|
+|9조|[노션링크 바로가기]()|
