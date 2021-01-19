@@ -57,4 +57,4 @@ Git 브랜치 전략 세우기
 |6조|[노션링크 바로가기](https://www.notion.so/DND-4-6-ed7064bca9be45b887a39240e27f7c2b)|
 |7조|[노션링크 바로가기](https://www.notion.so/d51b852f87c84db0a38101a52baba8c9)|
 |8조|[노션링크 바로가기](https://www.notion.so/D-D-4-8-1bd8e83c2b38406b9f2e0c429a8b35fb)|
-|9조|[노션링크 바로가기]()|
+|9조|[노션링크 바로가기](https://www.notion.so/e0b18a4413c7461080f2365d54413f80?v=4783c4caf9034d35bbcef082533ea42a)|
