@@ -45,16 +45,3 @@ Git 브랜치 전략 세우기
 |[8주차](https://github.com/DNDACADEMY/dnd-notice/wiki/8%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)|최종 발표|
 ***
 
-## 조별 대시보드
-
-|조이름|대시보드 링크|
-|------|---|
-|1조|[노션링크 바로가기](https://www.notion.so/D-D-4-1-140bf113bfd8421197c2a91941f417f0)|
-|2조|[노션링크 바로가기](https://www.notion.so/DND-2-c76d068731c24b34836a9b04d8ec1554)|
-|3조|[노션링크 바로가기](https://www.notion.so/DND-3-12b98040c0c242919b56b286b45fb36d)|
-|4조|[노션링크 바로가기](https://www.notion.so/DnD-4-1445a1f48ca34d17bf55beccf8263149)|
-|5조|[노션링크 바로가기](https://www.notion.so/330adbd74609421e89a9473e84a8204f)|
-|6조|[노션링크 바로가기](https://www.notion.so/DND-4-6-ed7064bca9be45b887a39240e27f7c2b)|
-|7조|[노션링크 바로가기](https://www.notion.so/d51b852f87c84db0a38101a52baba8c9)|
-|8조|[노션링크 바로가기](https://www.notion.so/D-D-4-8-1bd8e83c2b38406b9f2e0c429a8b35fb)|
-|9조|[노션링크 바로가기](https://www.notion.so/e0b18a4413c7461080f2365d54413f80?v=4783c4caf9034d35bbcef082533ea42a)|
